@@ -418,10 +418,6 @@ export default function ExerciseLibrary() {
           onClose={() => setSelectedExercise(null)}
         />
       )}
-      <p className="exercise-library-attribution">
-        Exercise GIFs by <a href="https://exercisedb.dev/" target="_blank" rel="noreferrer">ExerciseDB by AscendAPI</a>
-        {' '}· Yoga videos from <a href="https://www.pexels.com/license/" target="_blank" rel="noreferrer">Pexels</a>
-      </p>
     </section>
   );
 }
